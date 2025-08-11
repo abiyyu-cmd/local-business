@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Direktori Bisnis Lokal</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Tambah Leaflet CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">Direktori Bisnis Lokal</h1>
+
+      <!-- Bagian Pencarian dan Filter -->
+      <div class="filter-container">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Cari bisnis..."
+          class="input-field"
+        />
+        <select id="cityFilter" class="input-field">
+          <option value="">Semua Kota</option>
+          <option value="Jakarta">Jakarta</option>
+          <option value="Bandung">Bandung</option>
+          <option value="Yogyakarta">Yogyakarta</option>
+          <option value="Surabaya">Surabaya</option>
+          <option value="Bali">Bali</option>
+        </select>
+        <select id="categoryFilter" class="input-field">
+          <option value="">Semua Kategori</option>
+          <option value="Kafe">Kafe</option>
+          <option value="Restoran">Restoran</option>
+          <option value="Barbershop">Barbershop</option>
+        </select>
+      </div>
+
+      <!-- Daftar Bisnis -->
+      <div id="businessList" class="business-grid"></div>
+    </div>
+
+    <!-- Pastiin Leaflet JS ke-load sebelum filter.js -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="data.js"></script>
+    <script src="filter.js"></script>
+  </body>
+</html>
